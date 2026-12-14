@@ -1,16 +1,14 @@
-## Hi there 👋
+# Matej Barukcic
 
-<!--
-**matej0barukcic/matej0barukcic** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building OCR and Android tools for searchable documents.
 
-Here are some ideas to get you started:
+## What I work on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **OCR / document search** — Android apps (Capacitor + Tesseract) that OCR PDFs and images and make them searchable, e.g. OCR Iskalnik.
+- **PDF and document workflows** — extracting, indexing and comparing document content.
+- **CAD** — interested in CAD formats, drawings and automation (SolidWorks, DXF/DWG, glTF).
+
+## Current projects
+
+- **ClaudeCoworkREPO2** — web app projects.
+- Private OCR Android projects (ClaudeCoworkREPO / ClaudeCoworkREPO3) — APK builds via GitHub Actions.
